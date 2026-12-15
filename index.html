@@ -55,7 +55,7 @@
 <body>
 <div class="app">
   <div class="top">
-    <span id="progress">1 / 36</span>
+    <span id="progress"></span>
     <span id="avgTime">⏱ –</span>
     <span class="score-ok" id="okCount">✔ 0</span>
   </div>
@@ -81,10 +81,12 @@
 </div>
 
 <script>
-// Only the examples provided
+// The examples provided: the 2, 4, 5 and 8 times tables, plus the 3 times table
 const PROBLEMS = [
   [4,2],[8,2],[2,9],[2,6],[2,10],[5,9],[8,8],[2,7],[5,8],[5,2],[4,7],[2,8],[2,5],[4,4],[4,10],[5,10],[8,10],[4,6],
-  [8,9],[5,4],[8,7],[4,8],[2,4],[4,9],[2,3],[5,5],[8,3],[5,6],[8,6],[4,3],[8,5],[5,3],[8,4],[2,2],[4,5],[5,7]
+  [8,9],[5,4],[8,7],[4,8],[2,4],[4,9],[2,3],[5,5],[8,3],[5,6],[8,6],[4,3],[8,5],[5,3],[8,4],[2,2],[4,5],[5,7],
+  // the 3 times table
+  [3,2],[3,3],[3,4],[3,5],[3,6],[3,7],[3,8],[3,9],[3,10]
 ];
 
 const $ = id => document.getElementById(id);
